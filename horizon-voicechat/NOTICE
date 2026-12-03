@@ -1,0 +1,6 @@
+This crate is a Rust port of the network protocol and server-side routing logic of
+Simple Voice Chat (https://github.com/henkelmax/simple-voice-chat, branch 26.3),
+Copyright (c) Max Henkel - All Rights Reserved.
+
+It is published/distributed with the permission of the original author.
+Keep that permission (message, e-mail, Discord log) with this repository.
