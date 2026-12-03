@@ -1,0 +1,13 @@
+[package]
+name = "horizon-voicechat"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Simple Voice Chat compatible protocol + voice server core for Horizon / Starling"
+
+[dependencies]
+aes-gcm = "0.10"
+hmac = "0.12"
+sha2 = "0.10"
+rand = "0.8"
+uuid = "1"
